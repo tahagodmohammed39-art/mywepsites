@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اللغة العربية - منصة تَهَجُّد التعليمية</title>
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      background-color: #fdfaf4; /* أفويت */
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      color: #0056b3;
+      margin-top: 30px;
+    }
+
+    h2 {
+      color: #f5c400; /* أصفر */
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 40px;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #007bff; /* أزرق */
+      color: #f5c400; /* أصفر */
+      width: 200px;
+      height: 130px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      background-color: #0056b3;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 15px;
+      transition: background-color 0.3s;
+    }
+
+    .back:hover {
+      background-color: #003f88;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>مادة اللغة العربية</h1>
+  <h2>الوحدة الأولى</h2>
+
+  <div class="container">
+    <!-- النصوص -->
+    <a href="https://www.youtube.com/watch?v=CvaENxHJMtc" class="card">عباد الرحمن</a>
+    <a href="https://www.youtube.com/watch?v=az3IsKjPmak" class="card">كن جميلاً</a>
+
+    <!-- القراءة -->
+    <a href="https://www.youtube.com/watch?v=nzHXAqFPgNs" class="card">قصة أثر</a>
+    <a href="https://www.youtube.com/watch?v=4AMvKQwWQ3s" class="card">سميرة موسى</a>
+
+    <!-- النحو -->
+    <a href="https://www.youtube.com/watch?v=q7z1pHjkE44" class="card">المنادي</a>
+  </div>
+
+  <a href="./arabic2.html" class="back">الوحدة التانيه </a>
+  <a href="./lesson.html" class="back">الصفحه الرئيسيه</a>
+
+</body>
+</html>

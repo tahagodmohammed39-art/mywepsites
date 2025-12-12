@@ -1,0 +1,306 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<title>امتحان الرياضيات - دوال وتناسب</title>
+
+<style>
+    body {
+        background: linear-gradient(135deg, #001f3f, #555555); /* كحلي وجراي */
+        font-family: 'Cairo', sans-serif;
+        color: white;
+        text-align: right;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #ffcc00;
+        margin-bottom: 10px;
+    }
+
+    #timer {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 20px;
+        background: #003366;
+        padding: 10px;
+        border-radius: 12px;
+        color: #ffcc00;
+    }
+
+    .question {
+        background: #003366;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        border: 1px solid #ffffff55;
+    }
+
+    .option {
+        background: #ffcc00;
+        padding: 10px;
+        margin: 5px 0;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+    }
+
+    .option:hover {
+        background: #ffd633;
+    }
+
+    .correct {
+        background: #00cc66 !important;
+        color: black;
+    }
+
+    .wrong {
+        background: #ff3300 !important;
+        color: white;
+    }
+
+    #finishBtn {
+        display: block;
+        margin: 30px auto;
+        padding: 12px 35px;
+        background: #ffcc00;
+        color: black;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    #finishBtn:hover {
+        background: #d4b300;
+    }
+
+    #result {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 26px;
+        font-weight: bold;
+        color: #ffcc00;
+    }
+     button {
+      margin-top: 50px;
+      padding: 10px 30px;
+      background:  rgb(9, 10, 73);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #0a0011;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>امتحان الوحدة - دوال وتناسب</h1>
+
+<div id="timer">الوقت المتبقي: <span id="time">10:00</span></div>
+
+<div id="exam">
+
+    <!-- سؤال 1 -->
+    <div class="question" data-answer="ب">
+        <h3>1- إذا كانت د دالة من المجموعة س إلى المجموعة ص فإن: ص تسمي......</h3>
+        <div class="option">أ) مجال الداله</div>
+        <div class="option">ب) المجال المقابل الداله</div>
+        <div class="option">ج) مدي الداله</div>
+        <div class="option">د) قاعده الداله</div>
+    </div>
+
+    <!-- سؤال 2 -->
+    <div class="question" data-answer="ج">
+        <h3>2- الداله د:د(س)=س(س-٢س^٢) هي الداله كثيره الحدود من الدرجه.....</h3>
+        <div class="option">أ) الاولي</div>
+        <div class="option">ب) التانيه</div>
+        <div class="option">ج) التالته</div>
+        <div class="option">د) الرابعه</div>
+    </div>
+
+    <!-- سؤال 3 -->
+    <div class="question" data-answer="د">
+        <h3>3- الداله د:د(س)=٩ يمثلها بيانيا خط مستقيم يمر بالنقطه (٧،...)</h3>
+        <div class="option">أ) -٧</div>
+        <div class="option">ب) صفر</div>
+        <div class="option">ج) ٧</div>
+        <div class="option">د) ٩</div>
+    </div>
+
+    <!-- سؤال 4 -->
+    <div class="question" data-answer="ج">
+        <h3>4- الثالث المتناسب للأعداد ٤،١٢،...،٤٨ هو......</h3>
+        <div class="option">أ) ٧</div>
+        <div class="option">ب) ٣٢</div>
+        <div class="option">ج) ١٦</div>
+        <div class="option">د) ٣٦</div>
+    </div>
+
+    <!-- سؤال 5 -->
+    <div class="question" data-answer="ج">
+        <h3>5- إذا كانت: ا، ب، ج كميات متناسبه. فإن: أ/ج=....</h3>
+        <div class="option">أ) ب^٢/ا^٢</div>
+        <div class="option">ب) ج^٢/ب^٢</div>
+        <div class="option">ج) ب^٢/ج^٢</div>
+        <div class="option">د) ب^٢ج^٢</div>
+    </div>
+
+    <!-- سؤال 6 -->
+    <div class="question" data-answer="أ">
+        <h3>6- إذا كان: س ص=٥ ، فإن ص تتناسب طرديا مع........</h3>
+        <div class="option">أ) س^-١</div>
+        <div class="option">ب) س</div>
+        <div class="option">ج) ٥س</div>
+        <div class="option">د) س^٢</div>
+    </div>
+
+    <!-- سؤال 7 -->
+    <div class="question" data-answer="د">
+        <h3>7- من مقياس التشتت.......</h3>
+        <div class="option">أ) الوسيط</div>
+        <div class="option">ب) الوسط الحسابي</div>
+        <div class="option">ج) المنوال</div>
+        <div class="option">د) الانحراف المعياري</div>
+    </div>
+
+    <!-- سؤال 8 -->
+    <div class="question" data-answer="أ">
+        <h3>8- لأي زاويه حاده قياسها أ يكون: جا أ - جتا أ ظا أ = .......</h3>
+        <div class="option">أ) صفر</div>
+        <div class="option">ب) ١</div>
+        <div class="option">ج) -١</div>
+        <div class="option">د) ٢</div>
+    </div>
+
+    <!-- سؤال 9 -->
+    <div class="question" data-answer="أ">
+        <h3>9- إذا كان: ج زاويه حاده وكان: جا ج = جتا ج ، فإن: ظا ج=.......</h3>
+        <div class="option">أ) ١</div>
+        <div class="option">ب) ٢√</div>
+        <div class="option">ج) ٣√</div>
+        <div class="option">د) ٣√/٣</div>
+    </div>
+
+    <!-- سؤال 10 -->
+    <div class="question" data-answer="ج">
+        <h3>10- إذا كان البعد بين النقطتين (أ،٠) ،(١،٠) هو وحده طول واحده فإن: أ=.......</h3>
+        <div class="option">أ) ١</div>
+        <div class="option">ب) -١</div>
+        <div class="option">ج) صفر</div>
+        <div class="option">د) ٢</div>
+    </div>
+
+    <!-- سؤال 11 -->
+    <div class="question" data-answer="أ">
+        <h3>11- إذا كان: أب قطراً في الدائره حيث أ(٣،-٥) ،ب(١،٥) فإن مركز الدائره هو......</h3>
+        <div class="option">أ) (٤،-٢)</div>
+        <div class="option">ب) (٢،٤)</div>
+        <div class="option">ج) (٢،-٢)</div>
+        <div class="option">د) (٨،-٢)</div>
+    </div>
+
+    <!-- سؤال 12 -->
+    <div class="question" data-answer="أ">
+        <h3>12- ميل المستقيم الموازي لمحور الصادات هو.......</h3>
+        <div class="option">أ) غير معروف</div>
+        <div class="option">ب) صفر</div>
+        <div class="option">ج) ١</div>
+        <div class="option">د) -١</div>
+    </div>
+
+</div>
+
+<button id="finishBtn">إنهاء الامتحان</button>
+
+<div id="result"></div>
+
+<script>
+let questions = document.querySelectorAll(".question");
+let examFinished = false;
+
+questions.forEach(q => {
+    let answered = false;
+    let options = q.querySelectorAll(".option");
+
+    options.forEach(op => {
+        op.onclick = () => {
+            if (examFinished || answered) return;
+            answered = true;
+
+            let correct = q.dataset.answer;
+
+            if (op.innerText.trim().startsWith(correct)) {
+                op.classList.add("correct");
+            } else {
+                op.classList.add("wrong");
+                options.forEach(o => {
+                    if (o.innerText.trim().startsWith(correct)) o.classList.add("correct");
+                });
+            }
+        };
+    });
+});
+
+document.getElementById("finishBtn").onclick = finishExam;
+
+function finishExam() {
+    if (examFinished) return;
+
+    let score = 0;
+    questions.forEach(q => {
+        let options = q.querySelectorAll(".option");
+        options.forEach(op => {
+            if (op.classList.contains("correct") && op.innerText.trim().startsWith(q.dataset.answer)) score++;
+        });
+    });
+
+    examFinished = true;
+    document.getElementById("result").innerHTML =
+        "درجتك هي: " + score + " من " + questions.length;
+
+    document.getElementById("finishBtn").style.display = "none";
+}
+
+let minutes = 10;
+let seconds = 0;
+
+let timer = setInterval(() => {
+    if (minutes === 0 && seconds === 0) {
+        clearInterval(timer);
+        finishExam();
+    }
+
+    let timeDisplay = document.getElementById("time");
+
+    timeDisplay.textContent =
+        (minutes < 10 ? "0" + minutes : minutes) + ":" +
+        (seconds < 10 ? "0" + seconds : seconds);
+
+    if (seconds === 0) {
+        minutes--;
+        seconds = 59;
+    } else {
+        seconds--;
+    }
+
+}, 1000);
+</script>
+<button onclick="window.location.href='lesson.html'">العودة إلى الصفحة الرئيسية</button>
+
+</body>
+</html>
+

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>موقع تعليمي - الصف الثالث الإعدادي</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #1F3B6E;
+        color: white;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .branch, .topic, .lesson a {
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .branch {
+        background-color: #243A73;
+        padding: 15px;
+        text-align: center;
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .branch:hover {
+        background-color: #1A2B5C;
+    }
+
+    .topics {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .topic {
+        background-color: #3A6BBF;
+        padding: 12px;
+        text-align: center;
+    }
+
+    .topic:hover {
+        background-color: #2B59A0;
+    }
+
+    .lessons {
+        display: none;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 5px;
+        padding-left: 15px;
+    }
+
+    .lessons a {
+        display: block;
+        background-color: #5580D0;
+        padding: 8px;
+        color: #FFD700;
+        text-decoration: none;
+    }
+
+    .lessons a:hover {
+        background-color: #4165A8;
+    }
+    button {
+      margin-top: 50px;
+      padding: 10px 30px;
+      background: #010424;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #042697;
+    }
+</style>
+</head>
+<body>
+
+<div id="container"></div>
+
+<script>
+const container = document.getElementById('container');
+
+const data = [
+    {
+        name: "Algebra",
+        topics: [
+            { name:"Ratio, Proportion, Direct Variation, and Inverse Variation", lessons: [
+                { name: "Lesson 1: Ratio", link: "https://www.youtube.com/watch?v=1Y0OsxHq9v0" },
+                { name: "Lesson 2: Proportion", link: "https://www.youtube.com/watch?v=1Y0OsxHq9v0" },
+                { name: "Lesson 3: Direct Variation", link: "https://www.youtube.com/watch?v=ThH0TejO_oU" },
+                { name: "Lesson 4: Inverse Variation", link: "https://www.youtube.com/watch?v=ceYlErYppJU" }
+            ]},
+            { name: "Relations and Functions", lessons: [
+                { name: "Lesson 1: Cartesian Product", link: "https://www.youtube.com/watch?v=yuEkr5OkEcg" },
+                { name: "Lesson 2: Relation & Function", link: "https://www.youtube.com/watch?v=BEUS-Z_qmo0" },
+                { name: "Lesson 3: Polynomial Functions", link: "https://www.youtube.com/watch?v=HHe0JbKVX70" },
+                { name: "Lesson 4: Quadratic Relation", link: "https://www.youtube.com/watch?v=WgK6wj-FnQE" }
+            ]},
+            { name: "Statistics", lessons: [
+                { name: "Lesson 1: Data Collection", link: "https://www.youtube.com/watch?v=xw8F_8KaKOk" },
+                { name: "Lesson 2: Measures of Dispersion", link: "https://www.youtube.com/watch?v=YccLLeUtcPo" }
+            ]}
+        ]
+    },
+    {
+        name: "Geometry",
+        topics: [
+            { name: "Analytical geometry", lessons: [
+                { name: "Distance Between Two Points", link:"https://www.youtube.com/watch?v=bvW2d-gv61U"},
+                { name: "Slope of a Line", link: "https://www.youtube.com/watch?v=criqjPulC_s" },
+                { name: "Equation of Line (Slope & Intercept)", link: "https://www.youtube.com/watch?v=5BpGaC46fVU" },
+                { name: "Midpoint of a Segment", link: "https://www.youtube.com/watch?v=-IWJjKP-MHA" },
+            ]},
+            { name: "Trigonometry", lessons: [
+                { name: "Basic Trigonometric Ratios", link: "https://www.youtube.com/watch?v=4CsSfAmniPE"},
+                { name: "Trigonometric Ratios of Special Angles" ,link: "https://www.youtube.com/watch?v=Bzc8tb-ohcw" }
+            ]}
+        ]
+    }
+];
+
+// إنشاء الفروع
+data.forEach(branch => {
+    const branchDiv = document.createElement('div');
+    branchDiv.className = 'branch';
+    branchDiv.textContent = branch.name;
+    container.appendChild(branchDiv);
+
+    const topicsDiv = document.createElement('div');
+    topicsDiv.className = 'topics';
+    container.appendChild(topicsDiv);
+
+    branch.topics.forEach(topic => {
+        const topicDiv = document.createElement('div');
+        topicDiv.className = 'topic';
+        topicDiv.textContent = topic.name;
+        topicsDiv.appendChild(topicDiv);
+
+        const lessonsDiv = document.createElement('div');
+        lessonsDiv.className = 'lessons';
+        topic.lessons.forEach(lesson => {
+            const lessonLink = document.createElement('a');
+            lessonLink.href = lesson.link; 
+            lessonLink.target = "_blank";
+            lessonLink.textContent = lesson.name;
+            lessonsDiv.appendChild(lessonLink);
+        });
+        topicsDiv.appendChild(lessonsDiv);
+
+        topicDiv.addEventListener('click', () => {
+            lessonsDiv.style.display = lessonsDiv.style.display === 'flex' ? 'none' : 'flex';
+        });
+    });
+
+    branchDiv.addEventListener('click', () => {
+        topicsDiv.style.display = topicsDiv.style.display === 'flex' ? 'none' : 'flex';
+        topicsDiv.style.flexDirection = 'column';
+    });
+});
+</script>
+
+<button onclick="window.location.href='lesson.html'">Back to Home Page</button>
+<button onclick="window.location.href='exam math1.html'">Exam</button>
+
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<title>Math Exam - Unit Test</title>
+
+<style>
+    body {
+        background: linear-gradient(135deg, #001f3f, #555555); /* كحلي وجراي */
+        font-family: 'Cairo', sans-serif;
+        color: white;
+        text-align: left;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #ffcc00;
+        margin-bottom: 10px;
+    }
+
+    #timer {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 20px;
+        background: #003366;
+        padding: 10px;
+        border-radius: 12px;
+        color: #ffcc00;
+    }
+
+    .question {
+        background: #003366;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        border: 1px solid #ffffff55;
+    }
+
+    .option {
+        background: #ffcc00;
+        padding: 10px;
+        margin: 5px 0;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+    }
+
+    .option:hover {
+        background: #ffd633;
+    }
+
+    .correct {
+        background: #00cc66 !important;
+        color: black;
+    }
+
+    .wrong {
+        background: #ff3300 !important;
+        color: white;
+    }
+
+    #finishBtn {
+        display: block;
+        margin: 30px auto;
+        padding: 12px 35px;
+        background: #ffcc00;
+        color: black;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    #finishBtn:hover {
+        background: #d4b300;
+    }
+
+    #result {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 26px;
+        font-weight: bold;
+        color: #ffcc00;
+    }
+     button {
+      margin-top: 50px;
+      padding: 10px 30px;
+      background:  rgb(9, 10, 73);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #0a0011;
+    }
+
+</style>
+</head>
+
+<body>
+
+<h1>Math Exam - Unit Test</h1>
+
+<div id="timer">Time Remaining: <span id="time">10:00</span></div>
+
+<div id="exam">
+
+    <!-- Question 1 -->
+    <div class="question" data-answer="B">
+        <h3>1- If f is a function from set X to set Y, then Y is called......</h3>
+        <div class="option">A) Domain</div>
+        <div class="option">B) Codomain</div>
+        <div class="option">C) Range</div>
+        <div class="option">D) Function rule</div>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="question" data-answer="C">
+        <h3>2- The function f(x)=x(x-2x^2) is a polynomial of degree.....</h3>
+        <div class="option">A) First</div>
+        <div class="option">B) Second</div>
+        <div class="option">C) Third</div>
+        <div class="option">D) Fourth</div>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="question" data-answer="D">
+        <h3>3- The function f(x)=9 is represented graphically by a straight line passing through point (7,...)</h3>
+        <div class="option">A) -7</div>
+        <div class="option">B) 0</div>
+        <div class="option">C) 7</div>
+        <div class="option">D) 9</div>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="question" data-answer="C">
+        <h3>4- The third proportional of the numbers 4, 12, ..., 48 is......</h3>
+        <div class="option">A) 7</div>
+        <div class="option">B) 32</div>
+        <div class="option">C) 16</div>
+        <div class="option">D) 36</div>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="question" data-answer="C">
+        <h3>5- If A, B, C are proportional quantities, then A/C = ....</h3>
+        <div class="option">A) B^2 / A^2</div>
+        <div class="option">B) C^2 / B^2</div>
+        <div class="option">C) B^2 / C^2</div>
+        <div class="option">D) B^2 C^2</div>
+    </div>
+
+    <!-- Question 6 -->
+    <div class="question" data-answer="A">
+        <h3>6- If x·y=5, then y varies directly with ........</h3>
+        <div class="option">A) x^-1</div>
+        <div class="option">B) x</div>
+        <div class="option">C) 5x</div>
+        <div class="option">D) x^2</div>
+    </div>
+
+    <!-- Question 7 -->
+    <div class="question" data-answer="D">
+        <h3>7- The measure of dispersion is........</h3>
+        <div class="option">A) Median</div>
+        <div class="option">B) Mean</div>
+        <div class="option">C) Mode</div>
+        <div class="option">D) Standard deviation</div>
+    </div>
+
+    <!-- Question 8 -->
+    <div class="question" data-answer="A">
+        <h3>8- For any acute angle A, sin A - cos A tan A = .......</h3>
+        <div class="option">A) 0</div>
+        <div class="option">B) 1</div>
+        <div class="option">C) -1</div>
+        <div class="option">D) 2</div>
+    </div>
+
+    <!-- Question 9 -->
+    <div class="question" data-answer="A">
+        <h3>9- If angle C is acute and sin C = cos C, then tan C = .......</h3>
+        <div class="option">A) 1</div>
+        <div class="option">B) 2√</div>
+        <div class="option">C) 3√</div>
+        <div class="option">D) 3√/3</div>
+    </div>
+
+    <!-- Question 10 -->
+    <div class="question" data-answer="C">
+        <h3>10- If the distance between points (a,0) and (1,0) is 1 unit, then a = .......</h3>
+        <div class="option">A) 1</div>
+        <div class="option">B) -1</div>
+        <div class="option">C) 0</div>
+        <div class="option">D) 2</div>
+    </div>
+
+    <!-- Question 11 -->
+    <div class="question" data-answer="A">
+        <h3>11- If AB is the diameter of a circle where A(3,-5), B(1,5), the center of the circle is ......</h3>
+        <div class="option">A) (4,-2)</div>
+        <div class="option">B) (2,4)</div>
+        <div class="option">C) (2,-2)</div>
+        <div class="option">D) (8,-2)</div>
+    </div>
+
+    <!-- Question 12 -->
+    <div class="question" data-answer="A">
+        <h3>12- The slope of the line parallel to the y-axis is .......</h3>
+        <div class="option">A) Undefined</div>
+        <div class="option">B) 0</div>
+        <div class="option">C) 1</div>
+        <div class="option">D) -1</div>
+    </div>
+
+</div>
+
+<button id="finishBtn">Finish Exam</button>
+
+<div id="result"></div>
+
+<script>
+let questions = document.querySelectorAll(".question");
+let examFinished = false;
+
+questions.forEach(q => {
+    let answered = false;
+    let options = q.querySelectorAll(".option");
+
+    options.forEach(op => {
+        op.onclick = () => {
+            if (examFinished || answered) return;
+            answered = true;
+
+            let correct = q.dataset.answer;
+
+            if (op.innerText.trim().startsWith(correct)) {
+                op.classList.add("correct");
+            } else {
+                op.classList.add("wrong");
+                options.forEach(o => {
+                    if (o.innerText.trim().startsWith(correct)) o.classList.add("correct");
+                });
+            }
+        };
+    });
+});
+
+document.getElementById("finishBtn").onclick = finishExam;
+
+function finishExam() {
+    if (examFinished) return;
+
+    let score = 0;
+    questions.forEach(q => {
+        let options = q.querySelectorAll(".option");
+        options.forEach(op => {
+            if (op.classList.contains("correct") && op.innerText.trim().startsWith(q.dataset.answer)) score++;
+        });
+    });
+
+    examFinished = true;
+    document.getElementById("result").innerHTML =
+        "Your score: " + score + " out of " + questions.length;
+
+    document.getElementById("finishBtn").style.display = "none";
+}
+
+let minutes = 10;
+let seconds = 0;
+
+let timer = setInterval(() => {
+    if (minutes === 0 && seconds === 0) {
+        clearInterval(timer);
+        finishExam();
+    }
+
+    let timeDisplay = document.getElementById("time");
+
+    timeDisplay.textContent =
+        (minutes < 10 ? "0" + minutes : minutes) + ":" +
+        (seconds < 10 ? "0" + seconds : seconds);
+
+    if (seconds === 0) {
+        minutes--;
+        seconds = 59;
+    } else {
+        seconds--;
+    }
+
+}, 1000);
+</script>
+
+<button onclick="window.location.href='lesson.html'">Back to Home</button>
+
+</body>
+</html>
+
+
+</body>
+</html>

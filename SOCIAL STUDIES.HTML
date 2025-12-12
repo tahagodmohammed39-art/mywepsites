@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الدراسات</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF8DC; /* بيج أصفر */
+    margin: 0;
+    padding: 20px;
+  }
+
+  h1 {
+    text-align: center;
+    color: #5C4033; /* بني غامق */
+  }
+
+  .trapezoid {
+    margin: 40px auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 1000px;
+    color: white;
+    clip-path: polygon(10% 0%, 90% 0%, 100% 100%, 0% 100%);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+  }
+
+  .trapezoid.history {
+    background: linear-gradient(135deg, #5C4033, #A0522D); /* بني غامق + بني فاتح */
+  }
+
+  .trapezoid.geography {
+    background: linear-gradient(135deg, #FFD700, #A0522D, #1E90FF); /* أصفر + بني + أزرق */
+  }
+
+  .card {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+    padding: 15px;
+    width: 150px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+  }
+
+  .card a {
+    text-decoration: none;
+    color: #333;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+  }
+    
+  button {
+      margin-top: 50px;
+      padding: 10px 30px;
+      background: #01022b;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #1a1edd;
+    }
+
+
+
+</style>
+</head>
+<body>
+
+<h1>الدراسات</h1>
+
+<!-- التاريخ -->
+<div class="trapezoid history">
+  <div class="card"><a href="https://www.youtube.com/watch?v=ju8fdvfhri4" target="_blank">درس 1</a></div>
+  <div class="card"><a href="https://www.youtube.com/watch?v=5V1tlvs1YBo" target="_blank">درس 2</a></div>
+  <div class="card"><a href="https://www.youtube.com/watch?v=kRU_KWTUWPY" target="_blank">درس 3</a></div>
+  <div class="card"><a href="https://www.youtube.com/watch?v=zAZKcWtDdb4" target="_blank">درس 4</a></div>
+  <div class="card"><a href="https://www.youtube.com/watch?v=FpHAGlYcHDI" target="_blank">درس 5</a></div>
+  <div class="card"><a href="https://www.youtube.com/watch?v=biKqH9eSNPg" target="_blank">درس 6</a></div>
+</div>
+
+<!-- الجغرافيا -->
+<div class="trapezoid geography">
+  <div class="card"><a href="https://www.youtube.com/watch?v=X_Gep3Jrhdw&list=PLNZylwdJLcQlX5FHPGC8yYodHWqk4nvnA" target="_blank">درس 1</a></div>
+  <div class="card"><a href="https://www.youtube.com/watch?v=1PRAptIxAHU&list=PLNZylwdJLcQlX5FHPGC8yYodHWqk4nvnA&index=5" target="_blank">درس 2</a></div>
+  <div class="card"><a href="https://www.youtube.com/watch?v=cFsZAb0GD2g&list=PLNZylwdJLcQlX5FHPGC8yYodHWqk4nvnA&index=12" target="_blank">درس 3</a></div>
+  <div class="card"><a href="https://www.youtube.com/watch?v=zrYGMjGTaes&list=PLNZylwdJLcQlX5FHPGC8yYodHWqk4nvnA&index=16" target="_blank">درس 4</a></div>
+  <div class="card"><a href="https://www.youtube.com/watch?v=WZOG8Ufkma4&list=PLNZylwdJLcQlX5FHPGC8yYodHWqk4nvnA&index=17" target="_blank">درس 5</a></div>
+<div class="card"><a href="https://www.youtube.com/watch?v=-DSK9w03QN4&list=PLNZylwdJLcQlX5FHPGC8yYodHWqk4nvnA&index=19" target="_blank">درس 6</a></div>
+<div class="card"><a href="https://www.youtube.com/watch?v=x-O9ljd5Ipc&list=PLNZylwdJLcQlX5FHPGC8yYodHWqk4nvnA&index=20" target="_blank">درس 7</a></div>
+
+
+<button onclick="window.location.href='lesson.html'">العودة إلى الصفحة الرئيسية</button>
+<button onclick="window.location.href='examsocial.html'">الشامل</button>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لغات</title>
+
+    <style>
+        body {
+            font-family: "Cairo", sans-serif;
+            background: #e5e7eb; /* رصاصي فاتح */
+            margin: 0;
+            direction: rtl;
+        }
+
+        .header-btns {
+            padding: 20px 25px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            background: #1e3a8a; /* كحلي */
+            padding: 12px 28px;
+            border-radius: 12px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            box-shadow: 0 4px 10px #0003;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1e40af;
+            transform: translateY(-3px);
+        }
+
+        /* 3 كروت */
+        .container {
+            margin-top: 40px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 0 25px;
+        }
+
+        .card {
+            background: #1e3a8a; /* كحلي */
+            width: 32%;
+            padding: 30px 0 40px;
+            border-radius: 18px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 4px 12px #0003;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 18px #0004;
+        }
+
+        .card h2 {
+            margin-bottom: 25px;
+            font-size: 26px;
+        }
+
+        .card a {
+            display: block;
+            margin-right: 150PX;
+            text-decoration: none;
+            color: #facc15; /* أصفر جميل */
+            font-size: 20px;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+        .card a:hover {
+            color: #fde047;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- زرار الرجوع + فيديو AI -->
+    <div class="header-btns">
+        <a href="./lesson.html" class="btn">رجوع</a>
+        <a href="./my video.mp4" class="btn">فيديو AI</a>
+    </div>
+
+    <!-- 3 كروت -->
+    <div class="container">
+
+        <!-- Math -->
+        <div class="card">
+            <a href="./math1.html" class="card">
+            <h2>Math</h2>
+            </a>
+    
+        </div>
+
+        <!-- Science -->
+        <div class="card">
+            <a href="./science.html" class="card">
+            <h2>Science</h2>
+            </a>
+        </div>
+
+        <!-- French -->
+        <div class="card">
+            <a href="./french1.html"class="card">
+            <h2>French</h2>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<title>Science Exam - Unit 1</title>
+
+<style>
+    body {
+        background: #4B0082; /* purple */
+        font-family: 'Cairo', sans-serif;
+        color: white;
+        text-align: left;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #ffeb3b;
+        margin-bottom: 10px;
+    }
+
+    #timer {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 20px;
+        background: #2E0854; /* dark purple */
+        padding: 10px;
+        border-radius: 12px;
+        color: #ffeb3b;
+    }
+
+    .question {
+        background: #2E0854; /* dark purple */
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        border: 1px solid #ffffff55;
+    }
+
+    .option {
+        background: #B0B0B0; /* gray */
+        padding: 10px;
+        margin: 5px 0;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+    }
+
+    .option:hover {
+        background: #7A7A7A; /* dark gray */
+    }
+
+    .correct {
+        background: #C0FF33 !important; /* light green */
+        color: black;
+    }
+
+    .wrong {
+        background: #E53935 !important; /* red */
+        color: white;
+    }
+
+    #finishBtn {
+        display: block;
+        margin: 30px auto;
+        padding: 12px 35px;
+        background: #ffeb3b;
+        color: black;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    #finishBtn:hover {
+        background: #d4c115;
+    }
+
+    #result {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 26px;
+        font-weight: bold;
+        color: #ffeb3b;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Science Exam - Unit 1</h1>
+
+<div id="timer">Time Remaining: <span id="time">10:00</span></div>
+
+<div id="exam">
+
+<div class="question" data-answer="a">
+<h3>1- The motion in which an object covers equal distances in equal intervals of time is called:</h3>
+<div class="option">a) Uniform motion</div>
+<div class="option">b) Non-uniform motion</div>
+<div class="option">c) Circular motion</div>
+<div class="option">d) Variable motion</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>2- Relative speed is:</h3>
+<div class="option">a) Speed of an object relative to a stationary or moving observer</div>
+<div class="option">b) Speed in a specific direction</div>
+<div class="option">c) Speed in two opposite directions</div>
+<div class="option">d) Speed in one direction</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>3- Average speed is:</h3>
+<div class="option">a) Total distance ÷ total time</div>
+<div class="option">b) Distance ÷ time</div>
+<div class="option">c) Speed × time</div>
+<div class="option">d) Speed ÷ time</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>4- Motion in which an object covers unequal distances in equal intervals of time is called:</h3>
+<div class="option">a) Uniform motion</div>
+<div class="option">b) Non-uniform motion</div>
+<div class="option">c) Circular motion</div>
+<div class="option">d) Variable motion</div>
+</div>
+
+<div class="question" data-answer="d">
+<h3>5- The universe consists of:</h3>
+<div class="option">a) Galaxies only</div>
+<div class="option">b) Stars only</div>
+<div class="option">c) Planets only</div>
+<div class="option">d) Galaxies, stars, and planets</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>6- Mitosis produces:</h3>
+<div class="option">a) Two identical daughter cells</div>
+<div class="option">b) Four non-identical daughter cells</div>
+<div class="option">c) Two non-identical daughter cells</div>
+<div class="option">d) Four identical daughter cells</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>7- Meiosis produces:</h3>
+<div class="option">a) Two identical daughter cells</div>
+<div class="option">b) Four non-identical daughter cells</div>
+<div class="option">c) Two non-identical daughter cells</div>
+<div class="option">d) Four identical daughter cells</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>8- Mitosis occurs in:</h3>
+<div class="option">a) Somatic cells</div>
+<div class="option">b) Sex cells</div>
+<div class="option">c) Nerve cells</div>
+<div class="option">d) Muscle cells</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>9- Meiosis occurs in:</h3>
+<div class="option">a) Somatic cells</div>
+<div class="option">b) Sex cells</div>
+<div class="option">c) Nerve cells</div>
+<div class="option">d) Muscle cells</div>
+</div>
+
+<div class="question" data-answer="c">
+<h3>10- The number of chromosomes in daughter cells produced by mitosis is:</h3>
+<div class="option">a) Half the number in the parent cell</div>
+<div class="option">b) Double the number in the parent cell</div>
+<div class="option">c) Same as the number in the parent cell</div>
+<div class="option">d) Quarter the number in the parent cell</div>
+</div>
+
+<!-- يمكنك إضافة باقي الأسئلة بنفس الشكل -->
+
+</div>
+
+<button id="finishBtn">Finish Exam</button>
+
+<div id="result"></div>
+
+<script>
+let questions = document.querySelectorAll(".question");
+let examFinished = false;
+
+questions.forEach(q => {
+    let options = q.querySelectorAll(".option");
+
+    options.forEach(op => {
+        op.onclick = () => {
+            if (examFinished) return;
+
+            options.forEach(o => o.classList.remove("correct", "wrong"));
+            let correct = q.dataset.answer;
+
+            if (op.innerText.trim().toLowerCase().startsWith(correct)) {
+                op.classList.add("correct");
+            } else {
+                op.classList.add("wrong");
+            }
+        };
+    });
+});
+
+document.getElementById("finishBtn").onclick = finishExam;
+
+function finishExam() {
+    if (examFinished) return;
+
+    let score = 0;
+
+    questions.forEach(q => {
+        let options = q.querySelectorAll(".option");
+
+        options.forEach(op => {
+            if (op.classList.contains("correct")) {
+                score++;
+            }
+        });
+    });
+
+    examFinished = true;
+
+    document.getElementById("result").innerHTML =
+        "Your score: " + score + " out of " + questions.length;
+
+    document.getElementById("finishBtn").style.display = "none";
+}
+
+// 10-minute timer
+let minutes = 10;
+let seconds = 0;
+
+let timer = setInterval(() => {
+    if (minutes === 0 && seconds === 0) {
+        clearInterval(timer);
+        finishExam();
+    }
+
+    let timeDisplay = document.getElementById("time");
+
+    timeDisplay.textContent =
+        (minutes < 10 ? "0" + minutes : minutes) + ":" +
+        (seconds < 10 ? "0" + seconds : seconds);
+
+    if (seconds === 0) {
+        minutes--;
+        seconds = 59;
+    } else {
+        seconds--;
+    }
+
+}, 1000);
+</script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Cairo", sans-serif;
+      background: linear-gradient(135deg, #636366, #e2e2e2);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-box {
+      background-color: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      padding: 40px;
+      width: 320px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .login-box:hover {
+      transform: scale(1.03);
+    }
+
+    h2 {
+      color: #003366;
+      margin-bottom: 25px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    button {
+      width: 100%;
+      background: #007bff;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    p {
+      margin-top: 15px;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+    <h2>تسجيل الدخول</h2>
+    <input type="text" id="username" placeholder="اكتب اسمك هنا">
+    <select id="type">
+      <option value="">اختر نوع الدراسة</option>
+      <option value="ar">عربي</option>
+      <option value="lang">لغات</option>
+    </select>
+    <button onclick="login()">ابدأ الآن</button>
+    <p>مرحبًا بك في موقع المواد الدراسية 🌟</p>
+  </div>
+
+  <script>
+    function login() {
+      let name = document.getElementById("username").value.trim();
+      let type = document.getElementById("type").value;
+
+      if (name === "") {
+        alert("من فضلك اكتب اسمك أولاً 🌸");
+        return;
+      }
+
+      if (type === "") {
+        alert("من فضلك اختر نوع الدراسة (عربي أو لغات) 📚");
+        return;
+      }
+
+      if (type === "ar") {
+        window.location.href = "lesson.html"; // صفحة العربي
+      } else if (type === "lang") {
+        window.location.href = "languge.html"; // صفحة اللغات
+      }
+    }
+  </script>
+
+</body>
+</html>
+
+

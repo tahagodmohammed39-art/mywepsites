@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<title>امتحان العلوم - الوحدة الأولى</title>
+
+<style>
+    body {
+        background: #4B0082; /* purple */
+        font-family: 'Cairo', sans-serif;
+        color: white;
+        text-align: right;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #ffeb3b;
+        margin-bottom: 10px;
+    }
+
+    #timer {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 20px;
+        background: #2E0854; /* dark purple */
+        padding: 10px;
+        border-radius: 12px;
+        color: #ffeb3b;
+    }
+
+    .question {
+        background: #2E0854; /* dark purple */
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        border: 1px solid #ffffff55;
+    }
+
+    .option {
+        background: #B0B0B0; /* gray */
+        padding: 10px;
+        margin: 5px 0;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+    }
+
+    .option:hover {
+        background: #7A7A7A; /* dark gray */
+    }
+
+    .correct {
+        background: #C0FF33 !important; /* light green */
+        color: black;
+    }
+
+    .wrong {
+        background: #E53935 !important; /* red */
+        color: white;
+    }
+
+    #finishBtn {
+        display: block;
+        margin: 30px auto;
+        padding: 12px 35px;
+        background: #ffeb3b;
+        color: black;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    #finishBtn:hover {
+        background: #d4c115;
+    }
+
+    #result {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 26px;
+        font-weight: bold;
+        color: #ffeb3b;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>امتحان العلوم - الوحدة الأولى</h1>
+
+<div id="timer">الوقت المتبقي: <span id="time">10:00</span></div>
+
+<div id="exam">
+<!-- الأسئلة نفس ما كانت -->
+<div class="question" data-answer="أ">
+<h3>1- الحركة التي يقطع فيها الجسم مسافات متساوية في أزمنة متساوية تسمى:</h3>
+<div class="option">أ) حركة منتظمة</div>
+<div class="option">ب) حركة غير منتظمة</div>
+<div class="option">ج) حركة دورية</div>
+<div class="option">د) حركة متغيرة</div>
+</div>
+
+<div class="question" data-answer="أ">
+<h3>2- السرعة النسبية هي:</h3>
+<div class="option">أ) سرعة الجسم بالنسبة لمراقب ساكن أو متحرك</div>
+<div class="option">ب) سرعة الجسم في اتجاه معين</div>
+<div class="option">ج) سرعة الجسم في اتجاهين متضادين</div>
+<div class="option">د) سرعة الجسم في اتجاه واحد</div>
+</div>
+
+<div class="question" data-answer="أ">
+<h3>3- السرعة المتوسطة هي:</h3>
+<div class="option">أ) المسافة الكلية ÷ الزمن الكلي</div>
+<div class="option">ب) المسافة ÷ الزمن</div>
+<div class="option">ج) السرعة × الزمن</div>
+<div class="option">د) السرعة ÷ الزمن</div>
+</div>
+
+<div class="question" data-answer="ب">
+<h3>4- الحركة التي يقطع فيها الجسم مسافات غير متساوية في أزمنة متساوية تسمى:</h3>
+<div class="option">أ) حركة منتظمة</div>
+<div class="option">ب) حركة غير منتظمة</div>
+<div class="option">ج) حركة دائرية</div>
+<div class="option">د) حركة متغيرة</div>
+</div>
+
+<div class="question" data-answer="د">
+<h3>5- الكون يتكون من:</h3>
+<div class="option">أ) مجرات فقط</div>
+<div class="option">ب) نجوم فقط</div>
+<div class="option">ج) كواكب فقط</div>
+<div class="option">د) مجرات ونجوم وكواكب</div>
+</div>
+
+<div class="question" data-answer="أ">
+<h3>6- الانقسام الميتوزي ينتج عنه:</h3>
+<div class="option">أ) خليتان بنتان متشابهتان</div>
+<div class="option">ب) أربع خلايا بنت غير متشابهة</div>
+<div class="option">ج) خليتان بنتان غير متشابهتان</div>
+<div class="option">د) أربع خلايا بنت متشابهة</div>
+</div>
+
+<div class="question" data-answer="ب">
+<h3>7- الانقسام الميوزي ينتج عنه:</h3>
+<div class="option">أ) خليتان بنتان متشابهتان</div>
+<div class="option">ب) أربع خلايا بنت غير متشابهة</div>
+<div class="option">ج) خليتان بنتان غير متشابهتان</div>
+<div class="option">د) أربع خلايا بنت متشابهة</div>
+</div>
+
+<div class="question" data-answer="أ">
+<h3>8- الانقسام الميتوزي يحدث في:</h3>
+<div class="option">أ) الخلايا الجسدية</div>
+<div class="option">ب) الخلايا الجنسية</div>
+<div class="option">ج) الخلايا العصبية</div>
+<div class="option">د) الخلايا العضلية</div>
+</div>
+
+<div class="question" data-answer="ب">
+<h3>9- الانقسام الميوزي يحدث في:</h3>
+<div class="option">أ) الخلايا الجسدية</div>
+<div class="option">ب) الخلايا الجنسية</div>
+<div class="option">ج) الخلايا العصبية</div>
+<div class="option">د) الخلايا العضلية</div>
+</div>
+
+<div class="question" data-answer="ج">
+<h3>10- عدد الكروموسومات في الخلايا البنت الناتجة عن الانقسام الميتوزي هو:</h3>
+<div class="option">أ) نصف عدد الكروموسومات في الخلية الأم</div>
+<div class="option">ب) ضعف عدد الكروموسومات في الخلية الأم</div>
+<div class="option">ج) نفس عدد الكروموسومات في الخلية الأم</div>
+<div class="option">د) ربع عدد الكروموسومات في الخلية الأم</div>
+</div>
+
+<div class="question" data-answer="ج">
+<h3>11- ما هي وحدة قياس السرعة؟</h3>
+<div class="option">أ) متر</div>
+<div class="option">ب) ثانية</div>
+<div class="option">ج) متر/ثانية</div>
+<div class="option">د) كيلو جرام</div>
+</div>
+
+<div class="question" data-answer="د">
+<h3>12- ما هو تعريف الكون؟</h3>
+<div class="option">أ) مجموعة من النجوم</div>
+<div class="option">ب) مجموعة من الكواكب</div>
+<div class="option">ج) مجموعة من المجرات</div>
+<div class="option">د) كل ما سبق</div>
+</div>
+
+<div class="question" data-answer="د">
+<h3>13- ما هي أنواع الحركة؟</h3>
+<div class="option">أ) حركة منتظمة</div>
+<div class="option">ب) حركة غير منتظمة</div>
+<div class="option">ج) حركة دائرية</div>
+<div class="option">د) جميع ما سبق</div>
+</div>
+
+<div class="question" data-answer="أ">
+<h3>14- ما هو الانقسام الميتوزي؟</h3>
+<div class="option">أ) انقسام ينتج عنه خليتان بنتان متشابهتان</div>
+<div class="option">ب) انقسام ينتج عنه أربع خلايا بنت غير متشابهة</div>
+<div class="option">ج) انقسام ينتج عنه خليتان بنتان غير متشابهتان</div>
+<div class="option">د) انقسام ينتج عنه أربع خلايا بنت متشابهة</div>
+</div>
+
+<div class="question" data-answer="ب">
+<h3>15- ما هو الانقسام الميوزي؟</h3>
+<div class="option">أ) انقسام ينتج عنه خليتان بنتان متشابهتان</div>
+<div class="option">ب) انقسام ينتج عنه أربع خلايا بنت غير متشابهة</div>
+<div class="option">ج) انقسام ينتج عنه خليتان بنتان غير متشابهتان</div>
+<div class="option">د) انقسام ينتج عنه أربع خلايا بنت متشابهة</div>
+</div>
+
+</div>
+
+<button id="finishBtn">إنهاء الامتحان</button>
+
+<div id="result"></div>
+
+<script>
+let questions = document.querySelectorAll(".question");
+let examFinished = false;
+
+questions.forEach(q => {
+    let options = q.querySelectorAll(".option");
+
+    options.forEach(op => {
+        op.onclick = () => {
+            if (examFinished) return;
+
+            options.forEach(o => o.classList.remove("correct", "wrong"));
+            let correct = q.dataset.answer;
+
+            if (op.innerText.trim().startsWith(correct)) {
+                op.classList.add("correct");
+            } else {
+                op.classList.add("wrong");
+            }
+        };
+    });
+});
+
+document.getElementById("finishBtn").onclick = finishExam;
+
+function finishExam() {
+    if (examFinished) return;
+
+    let score = 0;
+
+    questions.forEach(q => {
+        let correct = q.dataset.answer;
+        let options = q.querySelectorAll(".option");
+
+        options.forEach(op => {
+            if (op.classList.contains("correct")) {
+                score++;
+            }
+        });
+    });
+
+    examFinished = true;
+
+    document.getElementById("result").innerHTML =
+        "درجتك هي: " + score + " من " + questions.length;
+
+    document.getElementById("finishBtn").style.display = "none";
+}
+
+// تايمر 10 دقايق
+let minutes = 10;
+let seconds = 0;
+
+let timer = setInterval(() => {
+    if (minutes === 0 && seconds === 0) {
+        clearInterval(timer);
+        finishExam();
+    }
+
+    let timeDisplay = document.getElementById("time");
+
+    timeDisplay.textContent =
+        (minutes < 10 ? "0" + minutes : minutes) + ":" +
+        (seconds < 10 ? "0" + seconds : seconds);
+
+    if (seconds === 0) {
+        minutes--;
+        seconds = 59;
+    } else {
+        seconds--;
+    }
+
+}, 1000);
+</script>
+
+</body>
+</html>
+
+

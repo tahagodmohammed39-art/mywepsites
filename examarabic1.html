@@ -1,0 +1,278 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<title>امتحان الشامل - عربي</title>
+
+<style>
+    body {
+        background: #0b1a33; 
+        font-family: 'Cairo', sans-serif;
+        color: white;
+        text-align: right;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #ffeb3b;
+        margin-bottom: 10px;
+    }
+
+    #timer {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 20px;
+        background: #112244;
+        padding: 10px;
+        border-radius: 12px;
+        color: #ffeb3b;
+    }
+
+    .question {
+        background: #112244;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        border: 1px solid #ffffff55;
+    }
+
+    .option {
+        background: #ffe066;
+        padding: 10px;
+        margin: 5px 0;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+    }
+
+    .option:hover {
+        background: #ffcc00;
+    }
+
+    .correct {
+        background: #cddc39 !important;
+        color: black;
+    }
+
+    .wrong {
+        background: #e53935 !important;
+        color: white;
+    }
+
+    #finishBtn {
+        display: block;
+        margin: 30px auto;
+        padding: 12px 35px;
+        background: #ffeb3b;
+        color: black;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    #finishBtn:hover {
+        background: #d4c115;
+    }
+
+    #result {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 26px;
+        font-weight: bold;
+        color: #ffeb3b;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>امتحان الوحدة الأولى - لغة عربية</h1>
+
+<div id="timer">الوقت المتبقي: <span id="time">10:00</span></div>
+
+<div id="exam">
+
+    <!-- نفس الأسئلة بتاعتك بالظبط -->
+    <div class="question" data-answer="ب">
+        <h3>1- يا جامع المال — حدد المنادى:</h3>
+        <div class="option">أ) يا</div>
+        <div class="option">ب) جامع</div>
+        <div class="option">ج) المال</div>
+        <div class="option">د) ضمير مستتر</div>
+    </div>
+
+    <div class="question" data-answer="ب">
+        <h3>2- إيها المعلم — نوع المنادى:</h3>
+        <div class="option">أ) مضاف</div>
+        <div class="option">ب) نكرة غير مقصودة</div>
+        <div class="option">ج) علم</div>
+        <div class="option">د) نكرة مقصودة</div>
+    </div>
+
+    <div class="question" data-answer="د">
+        <h3>3- حرف النداء للبعيد:</h3>
+        <div class="option">أ) أي</div>
+        <div class="option">ب) أ</div>
+        <div class="option">ج) إ</div>
+        <div class="option">د) أيا</div>
+    </div>
+
+    <div class="question" data-answer="أ">
+        <h3>4- يا خالدون — إعراب المنادى:</h3>
+        <div class="option">أ) مبني</div>
+        <div class="option">ب) مرفوع</div>
+        <div class="option">ج) مجرور</div>
+        <div class="option">د) منصوب</div>
+    </div>
+
+    <div class="question" data-answer="أ">
+        <h3>5- اللهم — تُبنى على:</h3>
+        <div class="option">أ) الضم</div>
+        <div class="option">ب) الفتح</div>
+        <div class="option">ج) تنصب بالفتح</div>
+        <div class="option">د) ترفع بالفتح</div>
+    </div>
+    >
+    <div class="question" data-answer="أ">
+        <h3>6- معنى كلمة (ثقيل):</h3>
+        <div class="option">أ) حمل</div>
+        <div class="option">ب) خفيف</div>
+        <div class="option">ج) صغير</div>
+        <div class="option">د) مكسور</div>
+    </div>
+
+    <!-- سؤال 7 -->
+    <div class="question" data-answer="أ">
+        <h3>7- مضاد (يظن):</h3>
+        <div class="option">أ) يتأكد</div>
+        <div class="option">ب) يشك</div>
+        <div class="option">ج) يغفل</div>
+        <div class="option">د) ينكر</div>
+    </div>
+
+    <!-- سؤال 8 -->
+    <div class="question" data-answer="ب">
+        <h3>8- جمع الحياة:</h3>
+        <div class="option">أ) أحياء</div>
+        <div class="option">ب) حيوات</div>
+        <div class="option">ج) حييات</div>
+        <div class="option">د) حيّ</div>
+    </div>
+
+    <!-- سؤال 9 -->
+    <div class="question" data-answer="ج">
+        <h3>9- نوع النكرة (عبء):</h3>
+        <div class="option">أ) للتحذير</div>
+        <div class="option">ب) للتعظيم</div>
+        <div class="option">ج) للتحقير</div>
+        <div class="option">د) للإفادة</div>
+    </div>
+
+    <!-- سؤال 10 -->
+    <div class="question" data-answer="أ">
+        <h3>10- الأجمل: تمتع بالصبح أم تمتع بالحياة؟</h3>
+        <div class="option">أ) تمتع بالصبح</div>
+        <div class="option">ب) تمتع بالحياة</div>
+        <div class="option">ج) كلاهما صحيح</div>
+        <div class="option">د) كلاهما خطأ</div>
+    </div>
+
+
+</div>
+
+<button id="finishBtn">إنهاء الامتحان</button>
+
+<div id="result"></div>
+
+<script>
+let questions = document.querySelectorAll(".question");
+let examFinished = false;
+
+// ============================
+// اختيار الإجابة لكل سؤال
+// ============================
+questions.forEach(q => {
+    let options = q.querySelectorAll(".option");
+
+    options.forEach(op => {
+        op.onclick = () => {
+            if (examFinished) return;
+
+            options.forEach(o => o.classList.remove("correct", "wrong"));
+            let correct = q.dataset.answer;
+
+            if (op.innerText.trim().startsWith(correct)) {
+                op.classList.add("correct");
+            } else {
+                op.classList.add("wrong");
+            }
+        };
+    });
+});
+
+// ============================
+// زر إنهاء الامتحان + حساب الدرجات
+// ============================
+document.getElementById("finishBtn").onclick = finishExam;
+
+function finishExam() {
+    if (examFinished) return;
+
+    let score = 0;
+
+    questions.forEach(q => {
+        let correct = q.dataset.answer;
+        let options = q.querySelectorAll(".option");
+
+        options.forEach(op => {
+            if (op.classList.contains("correct")) {
+                score++;
+            }
+        });
+    });
+
+    examFinished = true;
+
+    document.getElementById("result").innerHTML =
+        "درجتك هي: " + score + " من " + questions.length;
+
+    document.getElementById("finishBtn").style.display = "none";
+}
+
+// ============================
+// تايمر 10 دقايق
+// ============================
+let minutes = 10;
+let seconds = 0;
+
+let timer = setInterval(() => {
+    if (minutes === 0 && seconds === 0) {
+        clearInterval(timer);
+        finishExam();
+    }
+
+    let timeDisplay = document.getElementById("time");
+
+    timeDisplay.textContent =
+        (minutes < 10 ? "0" + minutes : minutes) + ":" +
+        (seconds < 10 ? "0" + seconds : seconds);
+
+    if (seconds === 0) {
+        minutes--;
+        seconds = 59;
+    } else {
+        seconds--;
+    }
+
+}, 1000);
+</script>
+
+</body>
+</html>

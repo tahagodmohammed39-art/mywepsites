@@ -1,0 +1,390 @@
+
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>امتحان الإنجليزي - تالتة إعدادي</title>
+<style>
+body {
+    background: #0b1a33;
+    font-family: 'Cairo', sans-serif;
+    color: white;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+    color: #ff69b4;
+    margin-bottom: 15px;
+}
+#timer {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+    background: #112244;
+    padding: 10px;
+    border-radius: 12px;
+    color: #ff69b4;
+}
+.question {
+    background: #112244;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #ff69b455;
+}
+.option {
+    background: #ff69b4;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    color: #fff;
+}
+.option:hover { background: #ff85c1; }
+.correct { background: #00ffff !important; color: black; }
+.wrong { background: #ff4500 !important; color: white; }
+#finishBtn {
+    display: block;
+    margin: 25px auto;
+    padding: 12px 35px;
+    background: #ff69b4;
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+#finishBtn:hover { background: #ff85c1; }
+#result {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 26px;
+    font-weight: bold;
+    color: #ff69b4;
+}
+   button {
+      margin-top: 50px;
+      padding: 10px 30px;
+      background:  rgb(238, 147, 233);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #a55bda;
+    }
+</style>
+</head>
+<body>
+
+<h1>امتحان الإنجليزي - تالتة إعدادي</h1>
+<div id="timer">الوقت المتبقي: <span id="time">20:00</span></div>
+
+<div id="exam">
+
+<!-- الأسئلة الـ30 -->
+<div class="question" data-answer="a">
+<h3>1. I ___________ to school every day.</h3>
+<div class="option">a) go</div>
+<div class="option">b) goes</div>
+<div class="option">c) going</div>
+<div class="option">d) went</div>
+</div>
+
+<div class="question" data-answer="c">
+<h3>2. She ___________ her homework yesterday.</h3>
+<div class="option">a) do</div>
+<div class="option">b) does</div>
+<div class="option">c) did</div>
+<div class="option">d) doing</div>
+</div>
+
+<div class="question" data-answer="c">
+<h3>3. They ___________ to the cinema last night.</h3>
+<div class="option">a) go</div>
+<div class="option">b) goes</div>
+<div class="option">c) went</div>
+<div class="option">d) going</div>
+</div>
+
+<div class="question" data-answer="d">
+<h3>4. I ___________ a book now.</h3>
+<div class="option">a) read</div>
+<div class="option">b) reads</div>
+<div class="option">c) reading</div>
+<div class="option">d) am reading</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>5. He ___________ to play football.</h3>
+<div class="option">a) like</div>
+<div class="option">b) likes</div>
+<div class="option">c) liking</div>
+<div class="option">d) like to</div>
+</div>
+
+<div class="question" data-answer="d">
+<h3>6. We ___________ to the park tomorrow.</h3>
+<div class="option">a) go</div>
+<div class="option">b) goes</div>
+<div class="option">c) going</div>
+<div class="option">d) will go</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>7. She ___________ a doctor.</h3>
+<div class="option">a) is</div>
+<div class="option">b) are</div>
+<div class="option">c) am</div>
+<div class="option">d) be</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>8. I ___________ to Egypt last year.</h3>
+<div class="option">a) go</div>
+<div class="option">b) went</div>
+<div class="option">c) going</div>
+<div class="option">d) goes</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>9. They ___________ their homework.</h3>
+<div class="option">a) do</div>
+<div class="option">b) does</div>
+<div class="option">c) did</div>
+<div class="option">d) doing</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>10. He ___________ a car.</h3>
+<div class="option">a) have</div>
+<div class="option">b) has</div>
+<div class="option">c) had</div>
+<div class="option">d) having</div>
+</div>
+
+<div class="question" data-answer="d">
+<h3>11. I ___________ to music now.</h3>
+<div class="option">a) listen</div>
+<div class="option">b) listens</div>
+<div class="option">c) listening</div>
+<div class="option">d) am listening</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>12. She ___________ a book yesterday.</h3>
+<div class="option">a) read</div>
+<div class="option">b) reads</div>
+<div class="option">c) reading</div>
+<div class="option">d) was reading</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>13. We ___________ to the beach last summer.</h3>
+<div class="option">a) go</div>
+<div class="option">b) went</div>
+<div class="option">c) going</div>
+<div class="option">d) goes</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>14. He ___________ a student.</h3>
+<div class="option">a) is</div>
+<div class="option">b) are</div>
+<div class="option">c) am</div>
+<div class="option">d) be</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>15. I ___________ a letter to my friend.</h3>
+<div class="option">a) write</div>
+<div class="option">b) writes</div>
+<div class="option">c) writing</div>
+<div class="option">d) am writing</div>
+</div>
+
+<div class="question" data-answer="d">
+<h3>16. They ___________ to the zoo tomorrow.</h3>
+<div class="option">a) go</div>
+<div class="option">b) goes</div>
+<div class="option">c) going</div>
+<div class="option">d) will go</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>17. She ___________ a song.</h3>
+<div class="option">a) sing</div>
+<div class="option">b) sings</div>
+<div class="option">c) singing</div>
+<div class="option">d) is singing</div>
+</div>
+
+<div class="question" data-answer="c">
+<h3>18. I ___________ my homework yesterday.</h3>
+<div class="option">a) do</div>
+<div class="option">b) does</div>
+<div class="option">c) did</div>
+<div class="option">d) doing</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>19. He ___________ a bike.</h3>
+<div class="option">a) ride</div>
+<div class="option">b) rides</div>
+<div class="option">c) riding</div>
+<div class="option">d) is riding</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>20. We ___________ to the cinema last night.</h3>
+<div class="option">a) go</div>
+<div class="option">b) went</div>
+<div class="option">c) going</div>
+<div class="option">d) goes</div>
+</div>
+
+<div class="question" data-answer="d">
+<h3>21. I ___________ a book now.</h3>
+<div class="option">a) read</div>
+<div class="option">b) reads</div>
+<div class="option">c) reading</div>
+<div class="option">d) am reading</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>22. She ___________ a doctor.</h3>
+<div class="option">a) is</div>
+<div class="option">b) are</div>
+<div class="option">c) am</div>
+<div class="option">d) be</div>
+</div>
+
+<div class="question" data-answer="d">
+<h3>23. They ___________ to the park tomorrow.</h3>
+<div class="option">a) go</div>
+<div class="option">b) goes</div>
+<div class="option">c) going</div>
+<div class="option">d) will go</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>24. He ___________ a car.</h3>
+<div class="option">a) have</div>
+<div class="option">b) has</div>
+<div class="option">c) had</div>
+<div class="option">d) having</div>
+</div>
+
+<div class="question" data-answer="d">
+<h3>25. I ___________ to music now.</h3>
+<div class="option">a) listen</div>
+<div class="option">b) listens</div>
+<div class="option">c) listening</div>
+<div class="option">d) am listening</div>
+</div>
+
+<div class="question" data-answer="d">
+<h3>26. She ___________ a song yesterday.</h3>
+<div class="option">a) sing</div>
+<div class="option">b) sings</div>
+<div class="option">c) singing</div>
+<div class="option">d) sang</div>
+</div>
+
+<div class="question" data-answer="b">
+<h3>27. We ___________ to the beach last summer.</h3>
+<div class="option">a) go</div>
+<div class="option">b) went</div>
+<div class="option">c) going</div>
+<div class="option">d) goes</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>28. He ___________ a student.</h3>
+<div class="option">a) is</div>
+<div class="option">b) are</div>
+<div class="option">c) am</div>
+<div class="option">d) be</div>
+</div>
+
+<div class="question" data-answer="a">
+<h3>29. I ___________ a letter to my friend.</h3>
+<div class="option">a) write</div>
+<div class="option">b) writes</div>
+<div class="option">c) writing</div>
+<div class="option">d) am writing</div>
+</div>
+
+<div class="question" data-answer="d">
+<h3>30. They ___________ to the zoo tomorrow.</h3>
+<div class="option">a) go</div>
+<div class="option">b) goes</div>
+<div class="option">c) going</div>
+<div class="option">d) will go</div>
+</div>
+
+</div>
+
+<button id="finishBtn">إنهاء الامتحان</button>
+<div id="result"></div>
+
+<script>
+let questions = document.querySelectorAll(".question");
+let examFinished = false;
+
+questions.forEach(q => {
+    let options = q.querySelectorAll(".option");
+    options.forEach(op => {
+        op.onclick = () => {
+            if (examFinished) return;
+            options.forEach(o => o.classList.remove("correct","wrong"));
+            let correct = q.dataset.answer;
+            if(op.innerText.trim().startsWith(correct)){
+                op.classList.add("correct");
+            } else {
+                op.classList.add("wrong");
+            }
+        };
+    });
+});
+
+document.getElementById("finishBtn").onclick = finishExam;
+
+function finishExam(){
+    if(examFinished) return;
+    let score = 0;
+    questions.forEach(q=>{
+        let options = q.querySelectorAll(".option");
+        options.forEach(op=>{
+            if(op.classList.contains("correct")) score++;
+        });
+    });
+    examFinished = true;
+    document.getElementById("result").innerHTML = "درجتك هي: "+score+" من "+questions.length;
+    document.getElementById("finishBtn").style.display = "none";
+}
+
+// تايمر 20 دقيقة
+let minutes = 20;
+let seconds = 0;
+let timer = setInterval(()=>{
+    if(minutes===0 && seconds===0){ clearInterval(timer); finishExam(); }
+    let timeDisplay = document.getElementById("time");
+    timeDisplay.textContent = (minutes<10?"0"+minutes:minutes)+":"+(seconds<10?"0"+seconds:seconds);
+    if(seconds===0){ minutes--; seconds=59; } else seconds--;
+},1000);
+</script>
+<button onclick="window.location.href='lesson.html'">Back to Home Page</button>
+</body>
+</html>
+
+

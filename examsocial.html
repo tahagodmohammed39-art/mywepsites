@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<title>امتحان الوحدة الأولى - دراسات</title>
+
+<style>
+    body {
+        background: linear-gradient(135deg, #ff8c42, #0b1a33); 
+        font-family: 'Cairo', sans-serif;
+        color: white;
+        text-align: right;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #ffe066;
+        margin-bottom: 10px;
+    }
+
+    #timer {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 20px;
+        background: #112244;
+        padding: 10px;
+        border-radius: 12px;
+        color: #ffe066;
+    }
+
+    .question {
+        background: #112244;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        border: 1px solid #ffffff55;
+    }
+
+    .option {
+        background: #ffe066;
+        padding: 10px;
+        margin: 5px 0;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+    }
+
+    .option:hover {
+        background: #ffd600;
+    }
+
+    .correct {
+        background: #cddc39 !important;
+        color: black;
+    }
+
+    .wrong {
+        background: #e53935 !important;
+        color: white;
+    }
+
+    #finishBtn {
+        display: block;
+        margin: 30px auto;
+        padding: 12px 35px;
+        background: #ffe066;
+        color: black;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    #finishBtn:hover {
+        background: #d4c115;
+    }
+
+    #result {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 26px;
+        font-weight: bold;
+        color: #ffe066;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>امتحان الوحدة الأولى - دراسات</h1>
+
+<div id="timer">الوقت المتبقي: <span id="time">10:00</span></div>
+
+<div id="exam">
+
+    <div class="question" data-answer="ج">
+        <h3>1- تقع هضبة لبرودا في شمال قارة؟</h3>
+        <div class="option">أ) استراليا</div>
+        <div class="option">ب) أمريكا الجنوبية</div>
+        <div class="option">ج) أمريكا الشمالية</div>
+        <div class="option">د) أفريقيا</div>
+    </div>
+
+    <div class="question" data-answer="أ">
+        <h3>2- أوسع سهول نهرية في العالم سهول حوض؟</h3>
+        <div class="option">أ) الأمازون</div>
+        <div class="option">ب) النيل</div>
+        <div class="option">ج) الكونغو</div>
+        <div class="option">د) الأورينوكوا</div>
+    </div>
+
+    <div class="question" data-answer="ب">
+        <h3>3- تمتد سلاسل جبال... شرق قارة أمريكا الشمالية؟</h3>
+        <div class="option">أ) روكي</div>
+        <div class="option">ب) الأبلاش</div>
+        <div class="option">ج) كسكيد</div>
+        <div class="option">د) سيرنيفادا</div>
+    </div>
+
+    <div class="question" data-answer="د">
+        <h3>4- تظهر السلاسل الجبلية غرب قارة آسيا ومنها جبال... في تركيا؟</h3>
+        <div class="option">أ) زاجروس</div>
+        <div class="option">ب) لبنان</div>
+        <div class="option">ج) أطلس</div>
+        <div class="option">د) طوروس</div>
+    </div>
+
+    <div class="question" data-answer="أ">
+        <h3>5- أعلى قمة في العالم قمة؟</h3>
+        <div class="option">أ) إفريست</div>
+        <div class="option">ب) كينيا</div>
+        <div class="option">ج) كليمنجارو</div>
+        <div class="option">د) دراكنزبرج</div>
+    </div>
+
+    <div class="question" data-answer="ج">
+        <h3>6- دخل الفرنسيون القاهرة عقب معركة؟</h3>
+        <div class="option">أ) شبراخيت</div>
+        <div class="option">ب) أبوقير البحرية</div>
+        <div class="option">ج) امبابه</div>
+        <div class="option">د) أبوقير البرية</div>
+    </div>
+
+    <div class="question" data-answer="ب">
+        <h3>7- حاول السلطان العثماني نقل محمد علي خارج مصر عام 1806 بضغط من؟</h3>
+        <div class="option">أ) فرنسا</div>
+        <div class="option">ب) بريطانيا</div>
+        <div class="option">ج) روسيا</div>
+        <div class="option">د) المماليك</div>
+    </div>
+
+    <div class="question" data-answer="د">
+        <h3>8- ظهرت طبقة... في عهد محمد علي كقوة اجتماعية مستقرة؟</h3>
+        <div class="option">أ) علماء الأزهر</div>
+        <div class="option">ب) التجار</div>
+        <div class="option">ج) المماليك</div>
+        <div class="option">د) البدو</div>
+    </div>
+
+    <div class="question" data-answer="د">
+        <h3>9- تخلص محمد علي من... في مذبح القلعة؟</h3>
+        <div class="option">أ) الجنود الألبان</div>
+        <div class="option">ب) الزعامة الشعبية</div>
+        <div class="option">ج) الأتراك</div>
+        <div class="option">د) المماليك</div>
+    </div>
+
+    <div class="question" data-answer="ج">
+        <h3>10- أدت حروب محمد علي في اليونان لضم جزيرة... إلى ولاية مصر؟</h3>
+        <div class="option">أ) مالطة</div>
+        <div class="option">ب) صقلية</div>
+        <div class="option">ج) كريت</div>
+        <div class="option">د) رودس</div>
+    </div>
+    تمام يا تهجد 💜، خلينا نكمل بقية الأسئلة للدراسات الاجتماعية بنفس النظام بدون أي مشاكل. هنزودهم من السؤال 11 لحد 15، كده يبقى عندك 15 سؤال جاهز بالكامل:
+
+<!-- سؤال 11 -->
+    <div class="question" data-answer="أ">
+        <h3>11- عاصمة مصر هي؟</h3>
+        <div class="option">أ) القاهرة</div>
+        <div class="option">ب) الإسكندرية</div>
+        <div class="option">ج) أسوان</div>
+        <div class="option">د) الأقصر</div>
+    </div>
+
+    <!-- سؤال 12 -->
+    <div class="question" data-answer="ب">
+        <h3>12- أطول نهر في العالم هو؟</h3>
+        <div class="option">أ) الأمازون</div>
+        <div class="option">ب) النيل</div>
+        <div class="option">ج) الفرات</div>
+        <div class="option">د) الكونغو</div>
+    </div>
+
+    <!-- سؤال 13 -->
+    <div class="question" data-answer="ج">
+        <h3>13- البحر الذي يحد مصر من الشمال هو؟</h3>
+        <div class="option">أ) البحر الأحمر</div>
+        <div class="option">ب) خليج السويس</div>
+        <div class="option">ج) البحر الأبيض المتوسط</div>
+        <div class="option">د) البحر الميت</div>
+    </div>
+
+    <!-- سؤال 14 -->
+    <div class="question" data-answer="ب">
+        <h3>14- تقع محافظة الإسكندرية على ساحل؟</h3>
+        <div class="option">أ) البحر الأحمر</div>
+        <div class="option">ب) البحر الأبيض المتوسط</div>
+        <div class="option">ج) خليج السويس</div>
+        <div class="option">د) البحر الميت</div>
+    </div>
+
+    <!-- سؤال 15 -->
+    <div class="question" data-answer="د">
+        <h3>15- أهم صادرات مصر الزراعية هي؟</h3>
+        <div class="option">أ) الأرز فقط</div>
+        <div class="option">ب) القطن فقط</div>
+        <div class="option">ج) القمح فقط</div>
+        <div class="option">د) الأرز والقطن والقمح</div>
+    </div>
+    
+
+</div>
+
+<button id="finishBtn">إنهاء الامتحان</button>
+
+<div id="result"></div>
+
+<script>
+let questions = document.querySelectorAll(".question");
+let examFinished = false;
+
+questions.forEach(q => {
+    let answered = false;
+    let options = q.querySelectorAll(".option");
+
+    options.forEach(op => {
+        op.onclick = () => {
+            if (examFinished || answered) return;
+            answered = true;
+
+            let correct = q.dataset.answer;
+
+            if (op.innerText.trim().startsWith(correct)) {
+                op.classList.add("correct");
+            } else {
+                op.classList.add("wrong");
+                // نظهر الصح كمان
+                options.forEach(o => {
+                    if (o.innerText.trim().startsWith(correct)) o.classList.add("correct");
+                });
+            }
+        };
+    });
+});
+
+document.getElementById("finishBtn").onclick = finishExam;
+
+function finishExam() {
+    if (examFinished) return;
+
+    let score = 0;
+    questions.forEach(q => {
+        let options = q.querySelectorAll(".option");
+        options.forEach(op => {
+            if (op.classList.contains("correct") && op.innerText.trim().startsWith(q.dataset.answer)) score++;
+        });
+    });
+
+    examFinished = true;
+    document.getElementById("result").innerHTML =
+        "درجتك هي: " + score + " من " + questions.length;
+
+    document.getElementById("finishBtn").style.display = "none";
+}
+
+let minutes = 10;
+let seconds = 0;
+
+let timer = setInterval(() => {
+    if (minutes === 0 && seconds === 0) {
+        clearInterval(timer);
+        finishExam();
+    }
+
+    let timeDisplay = document.getElementById("time");
+
+    timeDisplay.textContent =
+        (minutes < 10 ? "0" + minutes : minutes) + ":" +
+        (seconds < 10 ? "0" + seconds : seconds);
+
+    if (seconds === 0) {
+        minutes--;
+        seconds = 59;
+    } else {
+        seconds--;
+    }
+
+}, 1000);
+</script>
+<button onclick="window.location.href='lesson.html'">العودة إلى الصفحة الرئيسية</button>
+<button onclick="window.location.href='examsocial.html'">الشامل</button>
+</body>
+</html>
+
